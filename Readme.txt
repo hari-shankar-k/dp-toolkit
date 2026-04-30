@@ -1,5 +1,9 @@
 # Dynamic Programming Toolkit (C++)
 
+CCC Project for 4th SEM 2nd year 
+Section: 'S'
+SRM AP University
+
 ## Project Overview
 
 The **Dynamic Programming Toolkit** is a comprehensive, menu-driven C++ application developed as part of a B.Tech Computer Science and Engineering academic project. The primary objective of this project is to demonstrate the practical implementation of key Dynamic Programming (DP) algorithms while emphasizing clarity, modularity, and real-world relevance.
@@ -115,6 +119,7 @@ dp_toolkit.exe
 * K. Hari Shankar (AP24110011263)
 * Ch. Jagath Kamalesh (AP24110011312)
 * Prava Lalith Surya (AP24110011214)
+* Bommisetty Shanmukha(AP24110011317)
 
 Section: S
 
